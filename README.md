@@ -77,9 +77,4 @@ While building this project, I practiced:
 * Track **game history**
 * Improve **mobile responsiveness**
 
----
 
-## 👩‍💻 Author
-
-**Tella Sindhu Priya**
-CSE Student | Frontend & App Development Enthusiast
